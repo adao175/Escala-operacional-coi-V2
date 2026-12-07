@@ -128,13 +128,7 @@
    "prioridade_aju": 99,
    "prioridade_polo_principal": 4,
    "prioridade_polo_secundario": 1,
-   "ausencias": [
-    {
-     "inicio": "2026-11-16",
-     "fim": "2026-12-05",
-     "motivo": "Férias"
-    }
-   ]
+   "ausencias": []
   },
   {
    "letra": "B",
@@ -6215,12 +6209,12 @@
    "J"
   ],
   "2026-12|08-17|7": [
-   "9",
-   "I"
+   "I",
+   "9"
   ],
   "2026-12|08-17|8": [
-   "9",
-   "I"
+   "I",
+   "9"
   ],
   "2026-12|08-17|1": [
    "9",
@@ -7246,7 +7240,30 @@
   ],
   "2026-12|ATESTADO|3": [],
   "2026-12|BANCO_HORAS|3": [],
-  "2026-12|SOBREAVISO|3": []
+  "2026-12|SOBREAVISO|3": [],
+  "2026-12|MPS|4": [
+   "8",
+   "Y",
+   "6"
+  ],
+  "2026-12|MPS|5": [],
+  "2026-12|TREINAMENTO|4": [
+   "1",
+   "3"
+  ],
+  "2026-12|TREINAMENTO|5": [],
+  "2026-12|FERIAS|4": [
+   "4",
+   "I"
+  ],
+  "2026-12|FERIAS|5": [
+   "4",
+   "I"
+  ],
+  "2026-12|ATESTADO|4": [],
+  "2026-12|BANCO_HORAS|4": [],
+  "2026-12|BANCO_HORAS|5": [],
+  "2026-12|SOBREAVISO|5": []
  },
  "estadoInicial": {
   "1": {
@@ -7397,8 +7414,8 @@
  },
  "idx": 3,
  "turnosOcultos": [],
- "atualizadoEm": "2026-12-04",
- "atualizadoHora": "12:43",
+ "atualizadoEm": "2026-12-06",
+ "atualizadoHora": "21:58",
  "atualizadoPor": "ldsm4",
  "corManual": {
   "2026-9|10-18|1|N": "he",
@@ -26426,11 +26443,12 @@
      ],
      "6": [],
      "7": [
+      "I",
       "9"
      ],
      "8": [
-      "9",
-      "I"
+      "I",
+      "9"
      ],
      "9": [
       "9"
@@ -27742,9 +27760,7 @@
      "6": [
       "I"
      ],
-     "7": [
-      "I"
-     ],
+     "7": [],
      "8": [],
      "9": [
       "U"
